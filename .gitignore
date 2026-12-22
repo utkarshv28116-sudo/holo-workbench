@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-electron/
+
+# Auto-fetched MediaPipe runtime assets (restored by `npm install` postinstall)
+public/mediapipe/
+
+# Local generated outputs & Blender working files
+models/generated/
+*.blend
+*.blend1
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
